@@ -1,0 +1,30 @@
+{
+  "accounts": [
+    {
+      "name": "Acme Corporation",
+      "description": "Technology company specializing in enterprise solutions and cloud infrastructure",
+      "domain": "acme.com",
+      "external_ref": "EXT-001",
+      "tier": "enterprise"
+    },
+    {
+      "name": "Beta Industries",
+      "description": "Manufacturing company focused on sustainable production methods",
+      "domain": "beta-industries.com",
+      "tier": "mid-market"
+    },
+    {
+      "name": "Gamma Solutions",
+      "description": "Consulting firm providing digital transformation services",
+      "domain": "gamma-solutions.com",
+      "external_ref": "EXT-003",
+      "tier": "small-business"
+    },
+    {
+      "name": "Delta Enterprises",
+      "description": "Retail chain with focus on customer experience innovation",
+      "domain": "delta-enterprises.com",
+      "tier": "enterprise"
+    }
+  ]
+} 

@@ -1,0 +1,44 @@
+version: "2"
+name: "Account Creator"
+description: |
+  This snap-in creates DevRev accounts from JSON data.
+  It parses JSON input containing account information and creates the accounts in DevRev.
+
+service_account:
+  display_name: Account Creator Bot
+
+functions:
+  - name: operation_handler
+    description: function to handle account creation operations
+
+operations:
+  - name: create_accounts
+    display_name: Create Accounts from JSON
+    description: Parse JSON data and create DevRev accounts
+    slug: create_accounts
+    function: operation_handler
+    type: action
+    inputs:
+      fields:
+        - name: account_data_json
+          description: JSON string containing account data to create
+          field_type: text
+          is_required: true
+          ui:
+            display_name: Account Data (JSON)
+            placeholder: |
+              {
+                "accounts": [
+                  {
+                    "name": "Acme Corp",
+                    "description": "Technology company",
+                    "domain": "acme.com"
+                  }
+                ]
+              }
+    outputs:
+      fields:
+        - name: result
+          field_type: text
+          ui:
+            display_name: Creation Results

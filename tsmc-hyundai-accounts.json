@@ -1,0 +1,14 @@
+{
+  "accounts": [
+    {
+      "name": "TSMC",
+      "description": "Taiwan Semiconductor Manufacturing Company (TSMC) - Major semiconductor manufacturer expanding operations in Arizona, USA with new manufacturing facility. Employee Count: ~6,000 in US operations.",
+      "domain": "tsmc.com"
+    },
+    {
+      "name": "Hyundai",
+      "description": "Hyundai - Automotive manufacturer expanding US manufacturing operations with new facilities. Employee Count: ~7,000 in US manufacturing division.",
+      "domain": "hyundai.com"
+    }
+  ]
+} 

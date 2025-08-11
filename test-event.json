@@ -1,0 +1,25 @@
+{
+  "execution_metadata": {
+    "devrev_endpoint": "https://api.devrev.ai",
+    "request_id": "test-123"
+  },
+  "input_data": {
+    "resources": {},
+    "keyrings": {}
+  },
+  "payload": {
+    "data": {
+      "account_data_json": "{\"accounts\":[{\"name\":\"TSMC\",\"description\":\"Taiwan Semiconductor Manufacturing Company - Major semiconductor manufacturer expanding operations in Arizona USA. Employee Count: 6000 in US operations.\",\"domain\":\"tsmc.com\"},{\"name\":\"Hyundai\",\"description\":\"Hyundai - Automotive manufacturer expanding US manufacturing operations with new facilities. Employee Count: 7000 in US manufacturing division.\",\"domain\":\"hyundai.com\"}]}"
+    },
+    "metadata": {
+      "slug": "create_accounts",
+      "namespace": "account-creator-tulip-pilot"
+    }
+  },
+  "context": {
+    "secrets": {
+      "access_token": "your-test-token-here"
+    },
+    "devrev_endpoint": "https://api.devrev.ai"
+  }
+} 
